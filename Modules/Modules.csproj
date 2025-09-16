@@ -8,6 +8,9 @@
 
   <ItemGroup>
     <Folder Include="Courses\Infrastructure\" />
+    <Folder Include="Meal\API\" />
+    <Folder Include="Meal\Application\" />
+    <Folder Include="Meal\Infrastructure\" />
     <Folder Include="Menu\API\" />
     <Folder Include="Menu\Application\" />
     <Folder Include="Menu\Domain\" />

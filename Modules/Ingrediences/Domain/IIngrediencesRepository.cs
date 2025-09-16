@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Modules.Ingrediences.Domain
 {
-    internal class IIngrediencesRepository
+    public interface IIngrediencesRepository
     {
     }
 }
